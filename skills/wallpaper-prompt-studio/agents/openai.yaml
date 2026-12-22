@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wallpaper Prompt Studio"
+  short_description: "Analyze references and create wallpapers"
+  default_prompt: "Analyze this reference image and help me create a wallpaper from it."
